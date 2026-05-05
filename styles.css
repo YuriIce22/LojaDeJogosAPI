@@ -1,0 +1,8 @@
+.card:hover{
+    background-color: #111727;
+    color: #fed447
+}
+
+.font-josefin {
+    font-family: 'Josefin Sans', sans-serif;
+}
